@@ -10,7 +10,7 @@ When it comes to playing games, first of all you need to have a premium quality 
 * 	Corsair H2100
 * 	Look for the best wireless gaming headset
 
-When you decide to [best wireless gaming headset](http://www.headphonesencyclopedia.com/purchase-the-best-wireless-gaming-headsets/), there are some important factors to consider in your mind such as,
+When you decide to [purchase the best wireless gaming headset](http://www.headphonesencyclopedia.com/best-wireless-gaming-headsets/), there are some important factors to consider in your mind such as,
 
 ![Best Gaming Headsets](https://i.ytimg.com/vi/FDFyYnJC5fY/maxresdefault.jpg)
 
