@@ -1,14 +1,15 @@
 When it comes to playing games, first of all you need to have a premium quality pair of headsets. Whether you are playing for just fun and try to achieve better than your friends, the main thing to do is to purchase a new gaming wireless headset and start playing game with your opponents. By [choosing the right choice of headphone](http://www.pcworld.com/article/3012271/hardware/the-best-gaming-headsets-of-the-year.html), you will get more comfortable fit, a clearer mic and also have a sleek looking pair of cans to wear. Once you decide to invest in the best gaming headsets for wireless, you just look for the popular one that is well worth of your money. However, this is also a great investment for your gaming setup. Below are the lists of top most wireless gaming headsets that include:
 
-* 	Steel series Siberia 800
-* 	Creative sound blaster recon 3D omega
-* 	Astro gaming A50
-* 	Razer ManO’war
-* 	Plantronics audio 995
-* 	Creative sound blaster evo
-* 	Turtle beach ear force i60
-* 	Corsair H2100
-* 	Look for the best wireless gaming headset
+* 	Steel series Siberia 800
+* 	Creative sound blaster recon 3D omega
+* 	Astro gaming A50
+* 	Razer ManO’war
+* 	Plantronics audio 995
+* 	Creative sound blaster evo
+* 	Turtle beach ear force i60
+* 	Corsair H2100
+* 	Look for the best wireless gaming headset
+
 When you decide to purchase the [best wireless gaming headset](http://www.headphonesencyclopedia.com/best-wireless-gaming-headsets/), there are some important factors to consider in your mind such as,
 ![Best Gaming Headsets](https://i.ytimg.com/vi/FDFyYnJC5fY/maxresdefault.jpg)
 
@@ -43,11 +44,11 @@ When you search for the best wireless gaming headsets for you, it is very much i
 
 In addition to, you don’t pick the wireless gaming headsets if you find the following deal breakers,
 
-	Worst than a little better sound
-	Unreliable wireless
-	Poor quality of microphone
-	Throbbing ears after extending the game play
-	No volume control on headset
-	Less than four hours of headset battery life 
-	No way to mute mic from headset
+* 	Worst than a little better sound
+* 	Unreliable wireless
+* 	Poor quality of microphone
+* 	Throbbing ears after extending the game play
+* 	No volume control on headset
+* 	Less than four hours of headset battery life 
+* 	No way to mute mic from headset
 
